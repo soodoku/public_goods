@@ -19,6 +19,9 @@ Via https://www.washingtonpost.com/opinions/2023/08/17/irs-funding-tax-season-wa
 * How many services are available online?
 * Wait time: We call the state offices and track how much time it takes to pick up the call. 
 
+[Call records](data/wait_time.csv) cover eight calls on June 29–30, 2023. A blank wait time does not tell us whether anyone called. The records do not distinguish an automated answer from a person picking up.
+
+“Time Zone” lists the [time zones in each jurisdiction](https://www.law.cornell.edu/cfr/text/49/part-71). It does not identify the office that answered. The start and pickup columns retain the original EST labels. We do not know whether the caller adjusted for daylight saving time. The elapsed minutes are the same either way.
 
 ## Authors
 
